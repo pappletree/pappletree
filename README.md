@@ -1,4 +1,4 @@
-### Hi 👋
+### Hi
 
 Full-stack developer (almost 8 years) – Angular, TypeScript, Java backends, native Android and iOS.
 I build offline-capable PWAs without cloud lock-in and love automation, smart home and agentic engineering.
