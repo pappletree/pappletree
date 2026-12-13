@@ -13,15 +13,28 @@ shows how I build them – architecture (MVVM in Angular), coding guidelines, ho
 coding agents – with excerpts from the real code and live demos:
 
 - [Gym Tracker](https://pappletree.github.io/portfolio/gym-tracker/) – offline-first workout planner and logger
-- [Transcript Analyzer](https://pappletree.github.io/portfolio/transcript-analyzer/) – YouTube summaries with an LLM
+- [Transcript Analyzer](https://pappletree.github.io/portfolio/transcript-analyzer/) – Video transcript summaries with an LLM
 - [Application Manager](https://pappletree.github.io/portfolio/application-manager/) – job application documents as PDF
 
-**Stack:** Angular · TypeScript · Signals · PrimeNG · Tailwind CSS · Java · Spring Boot · FastAPI · Android · iOS · Playwright · Docker · GitHub Actions
+**Project stack:** Angular · TypeScript · Signals · NgRx Signals · PrimeNG · Tailwind CSS · PWA · IndexedDB (Dexie) · Java · Spring Boot · Python · FastAPI · PostgreSQL · SQLite · Playwright · Vitest · Docker · GitHub Actions
 
 ---
 
-Full-Stack-Entwickler (knapp 8 Jahre) – Angular, TypeScript, Java-Backends, native Android- und iOS-Apps.
-Ich baue offline-fähige PWAs ohne Cloud-Zwang und begeistere mich für Automatisierung, Smart Home und Agentic Engineering.
+### Hi
+
+Ich bin Patrick, ein leidenschaftlicher Techie und seit knapp neun Jahren Fullstack-Entwickler. Mein Kernstack sind Angular, TypeScript und Java Backends. Und ich habe mehrere Jahre native Android und iOS Apps entwickelt mit Java, Kotlin und Swift.
+
+In meinen eigenen Projekten liegt der Fokus derzeit auf offline-fähigen PWAs ohne Cloud-Zwang. Festgelegt bin ich darauf nicht: Entscheidend sind für mich eine saubere Architektur, Tests, Barrierefreiheit und eine klare, praktische Bedienung, unabhängig von der Plattform. Die Zukunft sehe ich trotz allem in Cloud-Apps, auch aufgrund von AI.
+
+Privat bin ich tief in der Smart-Home-Materie drin, in Automatisierung, Microcontrollern sowie Robotik und begeistere mich sehr für das Thema AI, klassisches Machine Learning und Agentic Engineering.
+
+Ich suche eine Festanstellung, bevorzugt in meiner Region oder remote.
 
 Die meisten meiner Projekte sind privat. Mein **[Portfolio](https://github.com/pappletree/portfolio#deutsch)**
-zeigt, wie ich sie baue – mit Auszügen aus dem echten Code und Live-Demos (Deutsch und Englisch).
+zeigt, wie ich sie baue – die Architektur (MVVM in Angular), meine Coding Guidelines, wie ich mit AI Agents arbeite – mit Auszügen aus dem echten Code und Live-Demos:
+
+- [Gym Tracker](https://pappletree.github.io/portfolio/gym-tracker/) – Offline-first Trainings-App und -Fortschrittsmessung
+- [Transcript Analyzer](https://pappletree.github.io/portfolio/transcript-analyzer/) – Video-Transkript-Zusammenfassungen mit einem LLM
+- [Application Manager](https://pappletree.github.io/portfolio/application-manager/) – Umfangreiche Erstellung und Verwaltung von eigenen Bewerbungsunterlagen
+
+**Stack der Projekte:** Angular · TypeScript · Signals · NgRx Signals · PrimeNG · Tailwind CSS · PWA · IndexedDB (Dexie) · Java · Spring Boot · Python · FastAPI · PostgreSQL · SQLite · Playwright · Vitest · Docker · GitHub Actions
