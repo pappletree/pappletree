@@ -1,8 +1,8 @@
-[Deutsch](#deutsch) · [English](#english) · [Social](#social)
+[Deutsch](#deutsch) · [English](#english) · [Social](#social-media)
 
-### Hi
+### English
 
-I'm Patrick, a passionate techie and a full-stack developer for almost nine years. My core stack is Angular, TypeScript and Java backends. And I spent several years building native Android and iOS apps with Java, Kotlin and Swift.
+Hi 👋, I'm Patrick, a passionate techie and a full-stack developer for almost nine years. My core stack is Angular, TypeScript and Java backends. And I spent several years building native Android and iOS apps with Java, Kotlin and Swift.
 
 In my own projects the current focus is on offline-capable PWAs without cloud lock-in. I am not tied to that: what matters to me is a clean architecture, tests, accessibility and a UI that is clear and practical to use, whatever the platform. All the same, I see the future in cloud apps, not least because of AI.
 
@@ -22,9 +22,9 @@ coding agents – with excerpts from the real code and live demos:
 
 ---
 
-### Hi
+### Deutsch
 
-Ich bin Patrick, ein leidenschaftlicher Techie und seit knapp neun Jahren Fullstack-Entwickler. Mein Kernstack sind Angular, TypeScript und Java Backends. Und ich habe mehrere Jahre native Android und iOS Apps entwickelt mit Java, Kotlin und Swift.
+Hi 👋, ich bin Patrick, ein leidenschaftlicher Techie und seit knapp neun Jahren Fullstack-Entwickler. Mein Kernstack sind Angular, TypeScript und Java Backends. Und ich habe mehrere Jahre native Android und iOS Apps entwickelt mit Java, Kotlin und Swift.
 
 In meinen eigenen Projekten liegt der Fokus derzeit auf offline-fähigen PWAs ohne Cloud-Zwang. Festgelegt bin ich darauf nicht: Entscheidend sind für mich eine saubere Architektur, Tests, Barrierefreiheit und eine klare, praktische Bedienung, unabhängig von der Plattform. Die Zukunft sehe ich trotz allem in Cloud-Apps, auch aufgrund von AI.
 
@@ -42,4 +42,7 @@ zeigt, wie ich sie baue – die Architektur (MVVM in Angular), meine Coding Guid
 **Stack der Projekte:** Angular · TypeScript · Signals · NgRx Signals · PrimeNG · Tailwind CSS · PWA · IndexedDB (Dexie) · Java · Spring Boot · Python · FastAPI · PostgreSQL · SQLite · Playwright · Vitest · Docker · GitHub Actions
 
 ---
-**Social Media:** [Instagram](https://www.instagram.com/DEIN_NAME) · [LinkedIn (soon)](https://)
+
+### Social Media
+
+[Instagram](https://www.instagram.com/DEIN_NAME) · [LinkedIn (soon)](https://)
