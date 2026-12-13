@@ -1,4 +1,4 @@
-[Deutsch](#deutsch) · [English](#english)
+[Deutsch](#deutsch) · [English](#english) · [Social](#social)
 
 ### Hi
 
@@ -40,3 +40,6 @@ zeigt, wie ich sie baue – die Architektur (MVVM in Angular), meine Coding Guid
 - [Application Manager](https://pappletree.github.io/portfolio/application-manager/) – Umfangreiche Erstellung und Verwaltung von eigenen Bewerbungsunterlagen
 
 **Stack der Projekte:** Angular · TypeScript · Signals · NgRx Signals · PrimeNG · Tailwind CSS · PWA · IndexedDB (Dexie) · Java · Spring Boot · Python · FastAPI · PostgreSQL · SQLite · Playwright · Vitest · Docker · GitHub Actions
+
+---
+**Social Media:** [Instagram](https://www.instagram.com/DEIN_NAME) · [LinkedIn (soon)](https://)
