@@ -1,3 +1,5 @@
+[Deutsch](#deutsch) · [English](#english)
+
 ### Hi
 
 I'm Patrick, a passionate techie and a full-stack developer for almost nine years. My core stack is Angular, TypeScript and Java backends. And I spent several years building native Android and iOS apps with Java, Kotlin and Swift.
